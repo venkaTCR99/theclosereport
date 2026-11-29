@@ -1,29 +1,29 @@
 📊 *WEEKLY CLOSE REPORT*
 ━━━━━━━━━━━━━━━━━━━
-📅 Week: 2026-11-17 → 2026-11-22
+📅 Week: 2026-11-25 → 2026-11-29
 
 🌍 *9 indices tracked*
-🟢 0 gained  |  🔴 9 declined
+🟢 9 gained  |  🔴 0 declined
 
 🏆 *TOP PERFORMERS*
 ╔═══════════════════╗
-  1. Bovespa        -1.86%
-  2. FTSE 100       -3.21%
-  3. ASX 200        -3.27%
+  1. Bovespa        +5.85%
+  2. Euro Stoxx     +3.30%
+  3. DAX            +2.99%
 ╚═══════════════════╝
 
 📉 *BIGGEST DECLINERS*
 ╔═══════════════════╗
-  1. Nasdaq         -6.46%
-  2. S&P 500        -5.44%
-  3. Dow Jones      -4.92%
+  1. Dow Jones      1.29%
+  2. ASX 200        1.62%
+  3. S&P 500        1.92%
 ╚═══════════════════╝
 
 ━━━━━━━━━━━━━━━━━━━
 📌 *Factual observations:*
-◆ Bovespa led gains at -1.86%
-◆ Nasdaq biggest decline at -6.46%
-◆ 0 of 9 indices closed positive for the week
+◆ Bovespa led gains at +5.85%
+◆ Dow Jones biggest decline at 1.29%
+◆ 9 of 9 indices closed positive for the week
 
 ━━━━━━━━━━━━━━━━━━━
 _For informational purposes only._
