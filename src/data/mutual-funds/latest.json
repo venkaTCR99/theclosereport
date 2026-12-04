@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T17:48:07Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T22:58:26Z",
   "source": "AMFI India \u00b7 www.amfiindia.com",
   "note": "NAV data published by AMFI. TheCloseReport publishes data only \u2014 no advice or recommendations.",
   "free_count": 5,
@@ -13,10 +13,10 @@
       "house": "SBI Mutual Fund",
       "category": "Large Cap",
       "tier": "free",
-      "nav": 109.7618,
-      "prev_nav": 110.5198,
-      "change": -0.758,
-      "change_pct": -0.69
+      "nav": 110.1117,
+      "prev_nav": 109.7618,
+      "change": 0.3499,
+      "change_pct": 0.32
     },
     {
       "scheme_code": "118989",
@@ -25,10 +25,10 @@
       "house": "HDFC Mutual Fund",
       "category": "Mid Cap",
       "tier": "free",
-      "nav": 231.181,
-      "prev_nav": 233.618,
-      "change": -2.437,
-      "change_pct": -1.04
+      "nav": 231.595,
+      "prev_nav": 231.181,
+      "change": 0.414,
+      "change_pct": 0.18
     },
     {
       "scheme_code": "122639",
@@ -37,10 +37,10 @@
       "house": "PPFAS Mutual Fund",
       "category": "Flexi Cap",
       "tier": "free",
-      "nav": 96.5098,
-      "prev_nav": 97.4443,
-      "change": -0.9345,
-      "change_pct": -0.96
+      "nav": 96.1525,
+      "prev_nav": 96.5098,
+      "change": -0.3573,
+      "change_pct": -0.37
     },
     {
       "scheme_code": "120716",
@@ -49,10 +49,10 @@
       "house": "UTI Mutual Fund",
       "category": "Index",
       "tier": "free",
-      "nav": 180.6938,
-      "prev_nav": 182.42,
-      "change": -1.7262,
-      "change_pct": -0.95
+      "nav": 181.0474,
+      "prev_nav": 180.6938,
+      "change": 0.3536,
+      "change_pct": 0.2
     },
     {
       "scheme_code": "118778",
@@ -61,10 +61,10 @@
       "house": "Nippon India MF",
       "category": "Small Cap",
       "tier": "free",
-      "nav": 206.1069,
-      "prev_nav": 206.7807,
-      "change": -0.6738,
-      "change_pct": -0.33
+      "nav": 205.7253,
+      "prev_nav": 206.1069,
+      "change": -0.3816,
+      "change_pct": -0.19
     },
     {
       "scheme_code": "118834",
@@ -73,10 +73,10 @@
       "house": "Mirae Asset MF",
       "category": "Large Cap",
       "tier": "premium",
-      "nav": 184.433,
-      "prev_nav": 185.768,
-      "change": -1.335,
-      "change_pct": -0.72
+      "nav": 184.752,
+      "prev_nav": 184.433,
+      "change": 0.319,
+      "change_pct": 0.17
     },
     {
       "scheme_code": "120505",
@@ -85,10 +85,10 @@
       "house": "Axis Mutual Fund",
       "category": "Small Cap",
       "tier": "premium",
-      "nav": 147.99,
-      "prev_nav": 147.9,
-      "change": 0.09,
-      "change_pct": 0.06
+      "nav": 147.36,
+      "prev_nav": 147.99,
+      "change": -0.63,
+      "change_pct": -0.43
     },
     {
       "scheme_code": "127042",
@@ -97,10 +97,10 @@
       "house": "Motilal Oswal MF",
       "category": "Mid Cap",
       "tier": "premium",
-      "nav": 122.5471,
-      "prev_nav": 123.4065,
-      "change": -0.8594,
-      "change_pct": -0.7
+      "nav": 122.2938,
+      "prev_nav": 122.5471,
+      "change": -0.2533,
+      "change_pct": -0.21
     },
     {
       "scheme_code": "120586",
@@ -109,10 +109,10 @@
       "house": "ICICI Prudential MF",
       "category": "Hybrid",
       "tier": "premium",
-      "nav": 125.94,
-      "prev_nav": 127.03,
-      "change": -1.09,
-      "change_pct": -0.86
+      "nav": 126.04,
+      "prev_nav": 125.94,
+      "change": 0.1,
+      "change_pct": 0.08
     },
     {
       "scheme_code": "119533",
@@ -121,10 +121,10 @@
       "house": "Aditya Birla Sun Life",
       "category": "Large Cap",
       "tier": "premium",
-      "nav": 122.0484,
-      "prev_nav": 122.0315,
-      "change": 0.0169,
-      "change_pct": 0.01
+      "nav": 121.9948,
+      "prev_nav": 122.0484,
+      "change": -0.0536,
+      "change_pct": -0.04
     }
   ]
 }
