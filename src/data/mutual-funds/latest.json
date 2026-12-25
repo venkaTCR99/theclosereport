@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-24T21:00:03Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T21:05:55Z",
   "source": "AMFI India \u00b7 www.amfiindia.com",
   "note": "NAV data published by AMFI. TheCloseReport publishes data only \u2014 no advice or recommendations.",
   "free_count": 5,
@@ -14,9 +14,9 @@
       "category": "Large Cap",
       "tier": "free",
       "nav": 108.0422,
-      "prev_nav": 108.8129,
-      "change": -0.7707,
-      "change_pct": -0.71
+      "prev_nav": 108.0422,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "118989",
@@ -26,9 +26,9 @@
       "category": "Mid Cap",
       "tier": "free",
       "nav": 230.813,
-      "prev_nav": 233.24,
-      "change": -2.427,
-      "change_pct": -1.04
+      "prev_nav": 230.813,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "122639",
@@ -37,10 +37,10 @@
       "house": "PPFAS Mutual Fund",
       "category": "Flexi Cap",
       "tier": "free",
-      "nav": 96.3245,
-      "prev_nav": 96.2368,
-      "change": 0.0877,
-      "change_pct": 0.09
+      "nav": 95.6431,
+      "prev_nav": 96.3245,
+      "change": -0.6814,
+      "change_pct": -0.71
     },
     {
       "scheme_code": "120716",
@@ -50,9 +50,9 @@
       "category": "Index",
       "tier": "free",
       "nav": 178.0805,
-      "prev_nav": 179.8114,
-      "change": -1.7309,
-      "change_pct": -0.96
+      "prev_nav": 178.0805,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "118778",
@@ -62,9 +62,9 @@
       "category": "Small Cap",
       "tier": "free",
       "nav": 204.8225,
-      "prev_nav": 205.8878,
-      "change": -1.0653,
-      "change_pct": -0.52
+      "prev_nav": 204.8225,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "118834",
@@ -74,9 +74,9 @@
       "category": "Large Cap",
       "tier": "premium",
       "nav": 182.649,
-      "prev_nav": 183.973,
-      "change": -1.324,
-      "change_pct": -0.72
+      "prev_nav": 182.649,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "120505",
@@ -86,9 +86,9 @@
       "category": "Small Cap",
       "tier": "premium",
       "nav": 147.75,
-      "prev_nav": 148.91,
-      "change": -1.16,
-      "change_pct": -0.78
+      "prev_nav": 147.75,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "127042",
@@ -98,9 +98,9 @@
       "category": "Mid Cap",
       "tier": "premium",
       "nav": 120.2378,
-      "prev_nav": 121.5489,
-      "change": -1.3111,
-      "change_pct": -1.08
+      "prev_nav": 120.2378,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "120586",
@@ -110,9 +110,9 @@
       "category": "Hybrid",
       "tier": "premium",
       "nav": 123.83,
-      "prev_nav": 125.01,
-      "change": -1.18,
-      "change_pct": -0.94
+      "prev_nav": 123.83,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "scheme_code": "119533",
@@ -122,9 +122,9 @@
       "category": "Large Cap",
       "tier": "premium",
       "nav": 122.3318,
-      "prev_nav": 122.2909,
-      "change": 0.0409,
-      "change_pct": 0.03
+      "prev_nav": 122.3318,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   ]
 }
